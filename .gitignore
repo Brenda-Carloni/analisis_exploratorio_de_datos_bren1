@@ -2,5 +2,6 @@ __pycache__
 .env
 .learn
 data/raw/*.csv 
+data/processed/*.csv 
 
 #De esta forma no nos llevamos nuestros archivos a Github.
